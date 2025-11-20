@@ -1,0 +1,55 @@
+📌 ATM Simulation System — Java Swing Project
+
+The ATM Simulation System is a Java-based desktop application that imitates real banking operations such as account signup, login authentication, cash withdrawal, balance enquiry, deposit, PIN change, and transaction history.
+The project is built using Java Swing, JDBC, JCalendar, and follows OOP-based modular architecture with multiple screens for each operation.
+
+This project is ideal for learning GUI development, event handling, database connectivity, and real-world banking workflows.
+
+🚀 Key Features
+🔐 1. User Authentication
+
+Secure Login Screen
+
+PIN verification
+
+Error handling for invalid credentials
+
+📝 2. New Account Registration
+
+Multi-step Signup Form (Personal Details, Address, Account Details)
+
+Auto-generated Form Number
+
+Date selection using JCalendar
+
+Radio buttons, text fields, validation, and proper UI layout
+
+💳 3. ATM Operations
+
+After logging in, the user can access:
+
+Feature	Description
+💰 Cash Withdrawal	Deducts amount and updates balance
+➕ Cash Deposit	Adds amount and updates balance
+🔄 PIN Change	Allows user to update ATM PIN
+📊 Balance Enquiry	Displays current account balance
+🧾 Mini Statement	Shows recent transactions
+↩ Fast Cash	Quick withdrawal options (₹100, ₹500, ₹1000, etc.)
+🏗️ Technical Stack
+Frontend (UI Layer)
+
+Java Swing
+Image-based UI using ImageIcon
+JFrame, JPanel, Layout Managers
+Event Handling (ActionListener)
+
+Backend
+Java JDBC
+MySQL / SQL database for:
+User details
+Account data
+Transaction records
+
+Libraries Used
+JCalendar (com.toedter.calendar.JDateChooser)
+Standard JDK (Java 8+) libraries
